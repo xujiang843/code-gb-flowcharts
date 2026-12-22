@@ -1,0 +1,4 @@
+interface:
+  display_name: "代码国标流程图"
+  short_description: "根据上传的源代码生成符合 GB/T 1526-1989 语义的 Mermaid 流程图"
+  default_prompt: "上传一个或多个源代码文件后，按文件顺序生成主程序流程图和核心函数级流程图。"
