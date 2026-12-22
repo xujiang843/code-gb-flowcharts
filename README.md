@@ -17,6 +17,10 @@
 ```text
 code-gb-flowcharts/
 ├── SKILL.md
+├── CLAUDE.md
+├── AGENTS.md
+├── prompts/
+│   └── code-gb-flowcharts.md
 └── agents/
     └── openai.yaml
 ```
@@ -35,7 +39,7 @@ Windows 用户通常使用：
 C:\Users\你的用户名\.codex\skills\code-gb-flowcharts\
 ```
 
-上传一个或多个源代码文件后，直接要求生成流程图即可。Skill 会按照文件上传顺序逐个处理，不需要预先提供入口函数名或函数清单。
+上传一个或多个源代码文件后，直接要求生成流程图即可。Skill 会按照文件上传顺序逐个处理，不需要预先提供入口函数名或函数清单。其他 Agent 可以读取 `prompts/code-gb-flowcharts.md`，Claude Code 和支持 `AGENTS.md` 的 Agent 可通过项目入口文件自动加载对应规则。
 
 ## 输出内容
 
